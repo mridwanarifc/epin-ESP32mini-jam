@@ -1,0 +1,28 @@
+Suara Giri 98.4 FM | http://streaming.girifm.com:8010/
+RDI 97.1 FM Jakarta | http://202.147.199.99:8000/stream
+Suara Muslim Surabaya | http://pu.klikhost.com:8052/
+EL SHADDAI FM SOLO | http://shaddai.onlivestreaming.net:9130/live
+Retjo Buntung 99.4 FM | http://45.64.97.82:9940/
+Sindo Trijaya 104.6 FM Jakarta | http://202.147.199.101:8000/;stream.nsv
+Genta FM Bali | http://stream.werdimedia.com:8200/
+Suara Muslim Surabaya | http://pu.klikhost.com:8052/stream/1/
+V Radio | http://202.147.199.100:8000/;stream.nsv
+Andika FM Kediri | http://andikafm.onlivestreaming.net:1057/stream
+Radio Dangdut Indonesia | http://202.147.199.99:8000/;
+Radio Islam Malang 1 | http://siaran.radioislam.my.id:11132/
+Radio Hang FM | http://185.47.62.52:8000/
+Suara Giri FM | http://streaming.girifm.com:8010/;stream.nsv
+Radio Dangdut Indonesia | http://202.147.199.99:8000/
+Radio Dangdut Indonesia | http://202.147.199.99:8000/;stream/1
+Radio Islam Malang 1 | http://malang.radioislam.my.id:11132/
+Bahtera Yudha FM Surabaya | http://streaming.bahterayudhafm.com:8050/;rojer.mp3
+Retjo Buntung | http://45.64.97.82:9940/stream
+Topfm | http://streaming.topfm951.net:9510/stream
+Global Radio Jakarta | http://202.147.199.98/;?1737921496499
+Unisi Radio | http://studio1.indostreamers.com:8002/stream
+Nindy Radio 98.2 FM | http://radio.garden/api/ara/content/listen/823zxnHk/channel.mp3
+Merdeka FM | http://streaming.merdekafm.com:8020/;stream.nsv
+Radio Magelang FM | http://202.65.114.229:9952/
+PrimaFM 95.8 | http://live.primafmindramayu.com:9580/primafm
+MNCU RADIO | http://8.215.206.157:8042/stream
+Akurat FM Solo | http://c1.siar.us:9350/stream
