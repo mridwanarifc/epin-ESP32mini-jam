@@ -76,12 +76,22 @@ private:
         };
         gpio_config(&io_conf);  // 应用配置
 
-        boot_button_.OnPressDown([]() { EpinGameButton(true); });
+        // Tekan pendek = bicara / pilih. Tekan lama = menu / konfirmasi.
+        static bool pressed_in_game = false;
+        boot_button_.OnPressDown([]() {
+            pressed_in_game = EpinGameActive();
+            EpinGameButton(true);
+        });
+        boot_button_.OnLongPress([]() {
+            if (pressed_in_game || EpinGameActive()) return;  // ditangani oleh game
+            RadioStop();
+            EpinGameOpenMenu();
+        });
         boot_button_.OnPressUp([]() { EpinGameButton(false); });
         boot_button_.OnDoubleClick([]() { if (RadioActive()) RadioNext(); else EpinGameOpenMenu(); });
 
         boot_button_.OnClick([this]() {
-            if (EpinGameActive()) return;
+            if (pressed_in_game || EpinGameActive()) return;
             if (RadioActive()) { RadioButtonClick(); return; }
             auto& app = Application::GetInstance();
             if (app.GetDeviceState() == kDeviceStateStarting) {

@@ -9,8 +9,8 @@
 #define AUDIO_I2S_GPIO_DIN  GPIO_NUM_1    // D0: SD mic
 #define AUDIO_I2S_GPIO_DOUT GPIO_NUM_2    // D1: DIN amp
 
-#define BOOT_BUTTON_GPIO   GPIO_NUM_44    // D7: tombol 1 (menu)
-#define TOUCH_BUTTON_GPIO  GPIO_NUM_9     // D10: tombol 2 (bicara)
+#define BOOT_BUTTON_GPIO   GPIO_NUM_44    // D7: satu-satunya tombol
+#define TOUCH_BUTTON_GPIO  GPIO_NUM_NC
 #define ASR_BUTTON_GPIO    GPIO_NUM_NC
 #define BUILTIN_LED_GPIO   GPIO_NUM_21    // LED bawaan XIAO
 
